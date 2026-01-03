@@ -11,9 +11,11 @@ This project modernizes the traditional SOAP approach by replacing the legacy SO
 ## 🏃‍♂️ Quick Start
 1.  Clone this repo.
 2.  Generate the WSDL file from saleforce instance and then stub jar file using WSC tool.
-2.  Add the JARs from as referenced libraries.
-3.  Create External Client app in salesfoce with OAuth enabled and update the generated `CLIENT_ID` and `CLIENT_SECRET` in properties/config.properties file 
-4.  Run the sample application to see the SOAP API in action!
+3.  Download the json jar library to deal with json object in project, download .jar file from the given link: https://repo1.maven.org/maven2/org/json/json/20251224/
+4.  Add the generated and downloaded JARs as referenced libraries.
+5.  Create External Client app in salesfoce with OAuth enabled and update the generated `CLIENT_ID` and `CLIENT_SECRET` in properties/config.properties file 
+6.  Run the sample application to see the SOAP API in action!
 
 ---
 *Check out the [YouTube video] for detailed setup instructions including WSDL generation, stub generation, connection and performing operations via SOAP API call.
+
